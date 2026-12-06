@@ -1,0 +1,5 @@
+*.jks
+*.db
+target/
+.idea/
+.vscode/
