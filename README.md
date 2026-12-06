@@ -2,7 +2,7 @@
 
 Course project, Programming 3, University of Oulu (2026)
 
-A multi-user HTTPS server in Java for storing and sharing astronomical observation records.
+A multi-user HTTPS server in Java for storing and sharing astronomical observation records
 
 ## Features
 - User registration (JSON, input validation, proper HTTP status codes)
